@@ -4,14 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TooToo</title>
-<meta name="description" content="Content brought to you by TooToo, the single-file GitHub repository viewer.">
+<title>PP Assets</title>
+<meta name="description" content="SVG icons, fonts and other assets shared by the Pushme-Pullyou tools and other repositories.">
 <meta name="tootoo-release" content="r7">
 <meta name="tootoo-built" content="2026-12-12 12:25">
 
 <!-- TOOTOO-CONFIG-START: your settings. Updates carry this block forward unchanged. -->
 <script>
 window.TOOTOO_CONFIG = {
+  description: 'SVG icons, fonts and other assets shared by the Pushme-Pullyou tools and other repositories.',
   "owner": "pushme-pullyou",
   "repo": "assets",
   "appName": "PP Assets",
